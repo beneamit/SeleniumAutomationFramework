@@ -19,4 +19,9 @@ public class TestDemo {
     public void testMethod(){
         System.out.println("This is test method...");
     }
+
+    @Test
+    public void testMethod2(){
+        System.out.println("This is second method added..");
+    }
 }
