@@ -5,8 +5,12 @@ on:
   workflow_dispatch:
 
   push:
+    branches:
+      - logintest
 
   pull_request:
+    branches:
+      - main
 
 jobs:
   selenium-tests:
@@ -22,12 +26,6 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: maven
-
-      - name: Verify Java Version
-        run: java -version
-
-      - name: Verify Maven Version
-        run: mvn -version
 
       - name: Execute Selenium TestNG Tests
         run: mvn --batch-mode clean test
